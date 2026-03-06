@@ -1,0 +1,1 @@
+Folder latihan linked list
